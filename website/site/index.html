@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coil Gun</title>
+<meta name="description" content="Interactive coil gun: change the coil and the slug, fire, and compare four predictions of the exit speed with measurements.">
+<link rel="preload" href="fonts/cmunrm.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg fill='%23D08A4E'%3E%3Crect x='5' y='5' width='22' height='6' rx='1'/%3E%3Crect x='5' y='21' width='22' height='6' rx='1'/%3E%3C/g%3E%3Cpath d='M0 16h32' stroke='%235AB0EA' stroke-width='2'/%3E%3Crect x='10' y='13.5' width='12' height='5' rx='2' fill='%234D5967'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="paper" aria-hidden="true"></canvas>
+
+<section id="opening" aria-label="Title">
+  <p class="sub">How fast does the slug leave? Change the coil, press fire, and see.</p>
+  <p class="team"><span>Youssef Mohamed</span><span>Mohamed Tamer</span><span>Omar Ihab</span><span>Mazen Adel</span><span>Mohammed Soliman</span></p>
+  <p class="course">CIE 328 &nbsp;·&nbsp; Topic C3, Team C3-3 &nbsp;·&nbsp; Fall 2026</p>
+  <button id="open" class="fire">Open the simulator</button>
+</section>
+
+<main id="app">
+  <header><button id="home" title="Play the opening again"><h1>Coil Gun</h1></button><div id="rule"></div></header>
+
+  <section id="left" aria-label="Launch">
+    <div id="stage" role="img" aria-label="Cut through the coil, to scale, with the slug on its axis"></div>
+    <p id="caption" aria-live="polite"></p>
+    <div id="actions">
+      <button id="fire" class="fire">Fire</button>
+      <label id="scrub"><span>time</span><input id="time" type="range" min="0" max="1000" value="0" aria-label="Time in the launch"><output id="clock">0 ms</output></label>
+      <dl>
+        <div><dt>exit speed</dt><dd id="speed">–</dd></div>
+        <div><dt>peak force</dt><dd id="peak">–</dd></div>
+        <div><dt>best pulse</dt><dd><button id="best" title="Use this pulse length">–</button></dd></div>
+      </dl>
+    </div>
+    <fieldset id="models"><legend>Launch with</legend></fieldset>
+    <p id="hint"></p>
+  </section>
+
+  <form id="panel" aria-label="Settings" onsubmit="return false"></form>
+
+  <section id="graphs" aria-label="Graphs">
+    <figure><figcaption>Force on the slug <span>(mN)</span></figcaption><canvas id="g-force"></canvas></figure>
+    <figure><figcaption>Magnetization inside the slug <span>(kA/m)</span></figcaption><canvas id="g-mag"></canvas></figure>
+    <figure><figcaption>Exit speed <span>(m/s)</span></figcaption><canvas id="g-speed"></canvas></figure>
+  </section>
+
+  <footer>
+    <p>Ideal current pulse, no friction, steel that never saturates. A slug of another size keeps the mean density of ours.</p>
+    <p>Runway sponsored by a protein bar (owner unknown).</p>
+  </footer>
+</main>
+<noscript><p style="padding:2rem">The simulator needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

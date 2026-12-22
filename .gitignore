@@ -1,0 +1,11 @@
+# Environments and caches
+.venv/
+.cache/
+__pycache__/
+media/
+media4k/
+.stills/
+
+# Built by slides/build.sh; the finished talk is attached to the GitHub release
+slides/slides/
+slides/dist/

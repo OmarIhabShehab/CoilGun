@@ -1,0 +1,25 @@
+[project]
+name = "coilgun"
+version = "1.0.0"
+description = "Coil-gun slug exit speeds: video measurement and comparison with two models, CST and a neural network"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+]
+
+[project.scripts]
+coilgun-measure = "coilgun.measure:main"
+coilgun-compare = "coilgun.compare:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+slides = [
+    "manim>=0.22.1",
+    "manim-slides>=5.7.1",
+]
