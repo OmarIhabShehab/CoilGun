@@ -43,7 +43,7 @@ done
 mkdir -p dist
 echo "==> exporting dist/$OUT.html"
 uv run --group slides manim-slides convert "${classes[@]}" "dist/$OUT.html" --one-file --offline \
-  -ccontrols=true -cprogress=true -cslide_number=false -cbackground_color="#FBFCFE"
+  -ctitle="Coil Gun" -ccontrols=true -cprogress=true -cslide_number=false -cbackground_color="#FBFCFE"
 if [[ "$OUT" != "preview" ]]; then
   echo "==> exporting dist/CoilGun-talk.pptx"
   uv run --group slides manim-slides convert "${classes[@]}" dist/CoilGun-talk.pptx
