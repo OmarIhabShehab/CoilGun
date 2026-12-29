@@ -100,7 +100,7 @@ CIE 328 Electromagnetic Fields and Waves I, Zewail City, Fall 2026. Team C3-3, i
 | Member | Work, as listed in the report |
 |---|---|
 | Youssef Mohamed | Theory and analysis, help with slides, report writing with Omar Ihab |
-| Mohamed Tamer | Python code and its analysis, help with hardware |
+| [Mohamed Tamer](https://github.com/MohamedO6) | Python code and its analysis, help with hardware |
 | Omar Ihab | All hardware work, with help from Mohamed Tamer, and report writing with Youssef Mohamed |
 | Mohammed Soliman | CST model and simulations |
 
